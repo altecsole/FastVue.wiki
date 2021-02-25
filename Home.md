@@ -1,7 +1,7 @@
 ## How to use the Powershell script with a FastVue YouTube Activity Report
 
 1. If you haven't already done so, you need to create a YouTube Activity Report in FastVue reporter and run it. 
-![Create the FastVue Activity report](https://queenelizabethcumbriasch-my.sharepoint.com/personal/jim_queenelizabeth_cumbria_sch_uk/_layouts/15/guestaccess.aspx?guestaccesstoken=aQppMW%2bJx4f9fj2bbOoSdZ9uqHBp%2boERXrEw3ZbjTQc%3d&docid=030b5d81a619940a1b53db8d216cb6eb5&rev=1)
+![Create the FastVue Activity report](https://drive.google.com/file/d/15CAapBgAEZ8rdReq8ZIWnRMK9Mj_sBx3/view?usp=sharing)
 
 2. Once run, export the result of the Activity report to a csv file.
 ![Export the result to csv](https://queenelizabethcumbriasch-my.sharepoint.com/personal/jim_queenelizabeth_cumbria_sch_uk/_layouts/15/guestaccess.aspx?guestaccesstoken=JhG3DG%2fLUUiKGOfVyl6Gt8TUqaIj%2bTb4U26v3FsyE0M%3d&docid=04ef8f4e91a66465881d7b34c74faeb8d&rev=1)
